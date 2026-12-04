@@ -1,0 +1,103 @@
+repro {'rows_compared': 1500, 'rows_identical': 1500}
+variant                      eco_bone_pO2_32  eco_bone_pO2_9p9  eco_combo_bone9p9_PTPRC  eco_control  eco_imm_CD68  eco_imm_PTPRC
+metric                                                                                                                           
+BASE_dormant_per_tank                 0.9840            0.9880                   1.0540       0.9820        0.9920         1.0500
+BASE_p_eliminated                     0.6360            0.6360                   0.6280       0.6340        0.6320         0.6260
+BASE_p_overt                          0.2440            0.2400                   0.2400       0.2460        0.2440         0.2460
+BASE_p_reservoir                      0.2880            0.2880                   0.3020       0.2880        0.2940         0.3020
+SSTAR_dormant_per_tank                1.1980            1.1980                   1.2740       1.1980        1.1980         1.2740
+SSTAR_minus_BASE_dormant              0.2140            0.2100                   0.2200       0.2160        0.2060         0.2240
+SSTAR_minus_BASE_eliminated           0.0040            0.0040                   0.0080       0.0060        0.0160         0.0100
+SSTAR_minus_BASE_overt               -0.2440           -0.2400                  -0.2400      -0.2460       -0.2440        -0.2460
+SSTAR_minus_BASE_reservoir            0.0720            0.0720                   0.0620       0.0720        0.0580         0.0620
+SSTAR_p_eliminated                    0.6400            0.6400                   0.6360       0.6400        0.6480         0.6360
+SSTAR_p_overt                         0.0000            0.0000                   0.0000       0.0000        0.0000         0.0000
+SSTAR_p_reservoir                     0.3600            0.3600                   0.3640       0.3600        0.3520         0.3640
+STUCK_dormant_per_tank                0.1600            0.1620                   0.1720       0.1600        0.1200         0.1700
+STUCK_minus_BASE_dormant             -0.8240           -0.8260                  -0.8820      -0.8220       -0.8720        -0.8800
+STUCK_minus_BASE_eliminated           0.2280            0.2300                   0.2280       0.2300        0.2480         0.2260
+STUCK_minus_BASE_overt               -0.1940           -0.1920                  -0.1780      -0.1960       -0.1860        -0.1800
+STUCK_minus_BASE_reservoir           -0.1840           -0.1840                  -0.1940      -0.1840       -0.2080        -0.1940
+STUCK_p_eliminated                    0.8640            0.8660                   0.8560       0.8640        0.8800         0.8520
+STUCK_p_overt                         0.0500            0.0480                   0.0620       0.0500        0.0580         0.0660
+STUCK_p_reservoir                     0.1040            0.1040                   0.1080       0.1040        0.0860         0.1080
+VS_CONTROL_BASE_dormant               0.0020            0.0060                   0.0720          NaN        0.0100         0.0680
+VS_CONTROL_BASE_eliminated            0.0020            0.0020                  -0.0060          NaN       -0.0020        -0.0080
+VS_CONTROL_BASE_overt                -0.0020           -0.0060                  -0.0060          NaN       -0.0020         0.0000
+VS_CONTROL_SSTAR_dormant              0.0000            0.0000                   0.0760          NaN        0.0000         0.0760
+VS_CONTROL_SSTAR_eliminated           0.0000            0.0000                  -0.0040          NaN        0.0080        -0.0040
+VS_CONTROL_SSTAR_overt                0.0000            0.0000                   0.0000          NaN        0.0000         0.0000
+VS_CONTROL_STUCK_dormant              0.0000            0.0020                   0.0120          NaN       -0.0400         0.0100
+VS_CONTROL_STUCK_eliminated           0.0000            0.0020                  -0.0080          NaN        0.0160        -0.0120
+VS_CONTROL_STUCK_overt                0.0000           -0.0020                   0.0120          NaN        0.0080         0.0160
+VS_CONTROL_fitblock_dormant           0.0023            0.0173                   0.0590          NaN       -0.0290         0.0497
+VS_CONTROL_fitblock_p_overt          -0.0017           -0.0070                  -0.0023          NaN       -0.0017         0.0047
+VS_CONTROL_loss_holdout               0.2174            2.9507                   3.4935          NaN       -1.1683        -0.4697
+loss_holdout                         10.1293           12.8626                  13.4054       9.9119        8.7436         9.4422
+                     variant                       metric    value       lo       hi
+0                eco_control                 loss_holdout   9.9119   7.5977  14.5350
+21           eco_bone_pO2_32                 loss_holdout  10.1293   8.3261  14.9229
+42           eco_bone_pO2_32      VS_CONTROL_loss_holdout   0.2174  -0.5333   0.8984
+43           eco_bone_pO2_32        VS_CONTROL_BASE_overt  -0.0020  -0.0059   0.0019
+44           eco_bone_pO2_32   VS_CONTROL_BASE_eliminated   0.0020  -0.0019   0.0059
+45           eco_bone_pO2_32      VS_CONTROL_BASE_dormant   0.0020  -0.0019   0.0059
+46           eco_bone_pO2_32       VS_CONTROL_SSTAR_overt   0.0000   0.0000   0.0000
+47           eco_bone_pO2_32  VS_CONTROL_SSTAR_eliminated   0.0000   0.0000   0.0000
+48           eco_bone_pO2_32     VS_CONTROL_SSTAR_dormant   0.0000   0.0000   0.0000
+49           eco_bone_pO2_32       VS_CONTROL_STUCK_overt   0.0000   0.0000   0.0000
+50           eco_bone_pO2_32  VS_CONTROL_STUCK_eliminated   0.0000   0.0000   0.0000
+51           eco_bone_pO2_32     VS_CONTROL_STUCK_dormant   0.0000   0.0000   0.0000
+52           eco_bone_pO2_32  VS_CONTROL_fitblock_p_overt  -0.0017  -0.0031  -0.0002
+53           eco_bone_pO2_32  VS_CONTROL_fitblock_dormant   0.0023  -0.0030   0.0077
+54          eco_bone_pO2_9p9                 loss_holdout  12.8626  11.1206  18.2524
+75          eco_bone_pO2_9p9      VS_CONTROL_loss_holdout   2.9507   0.1286   6.3420
+76          eco_bone_pO2_9p9        VS_CONTROL_BASE_overt  -0.0060  -0.0128   0.0008
+77          eco_bone_pO2_9p9   VS_CONTROL_BASE_eliminated   0.0020  -0.0019   0.0059
+78          eco_bone_pO2_9p9      VS_CONTROL_BASE_dormant   0.0060  -0.0128   0.0248
+79          eco_bone_pO2_9p9       VS_CONTROL_SSTAR_overt   0.0000   0.0000   0.0000
+80          eco_bone_pO2_9p9  VS_CONTROL_SSTAR_eliminated   0.0000   0.0000   0.0000
+81          eco_bone_pO2_9p9     VS_CONTROL_SSTAR_dormant   0.0000   0.0000   0.0000
+82          eco_bone_pO2_9p9       VS_CONTROL_STUCK_overt  -0.0020  -0.0059   0.0019
+83          eco_bone_pO2_9p9  VS_CONTROL_STUCK_eliminated   0.0020  -0.0019   0.0059
+84          eco_bone_pO2_9p9     VS_CONTROL_STUCK_dormant   0.0020  -0.0019   0.0059
+85          eco_bone_pO2_9p9  VS_CONTROL_fitblock_p_overt  -0.0070  -0.0100  -0.0040
+86          eco_bone_pO2_9p9  VS_CONTROL_fitblock_dormant   0.0173   0.0052   0.0295
+87             eco_imm_PTPRC                 loss_holdout   9.4422   7.3436  14.8686
+108            eco_imm_PTPRC      VS_CONTROL_loss_holdout  -0.4697  -2.0737   1.0611
+109            eco_imm_PTPRC        VS_CONTROL_BASE_overt   0.0000  -0.0078   0.0078
+110            eco_imm_PTPRC   VS_CONTROL_BASE_eliminated  -0.0080  -0.0158  -0.0002
+111            eco_imm_PTPRC      VS_CONTROL_BASE_dormant   0.0680   0.0251   0.1109
+112            eco_imm_PTPRC       VS_CONTROL_SSTAR_overt   0.0000   0.0000   0.0000
+113            eco_imm_PTPRC  VS_CONTROL_SSTAR_eliminated  -0.0040  -0.0151   0.0071
+114            eco_imm_PTPRC     VS_CONTROL_SSTAR_dormant   0.0760   0.0304   0.1216
+115            eco_imm_PTPRC       VS_CONTROL_STUCK_overt   0.0160   0.0050   0.0270
+116            eco_imm_PTPRC  VS_CONTROL_STUCK_eliminated  -0.0120  -0.0277   0.0037
+117            eco_imm_PTPRC     VS_CONTROL_STUCK_dormant   0.0100  -0.0125   0.0325
+118            eco_imm_PTPRC  VS_CONTROL_fitblock_p_overt   0.0047   0.0013   0.0080
+119            eco_imm_PTPRC  VS_CONTROL_fitblock_dormant   0.0497   0.0329   0.0664
+120             eco_imm_CD68                 loss_holdout   8.7436   6.7541  12.5915
+141             eco_imm_CD68      VS_CONTROL_loss_holdout  -1.1683  -3.2982   0.2086
+142             eco_imm_CD68        VS_CONTROL_BASE_overt  -0.0020  -0.0108   0.0068
+143             eco_imm_CD68   VS_CONTROL_BASE_eliminated  -0.0020  -0.0108   0.0068
+144             eco_imm_CD68      VS_CONTROL_BASE_dormant   0.0100  -0.0262   0.0462
+145             eco_imm_CD68       VS_CONTROL_SSTAR_overt   0.0000   0.0000   0.0000
+146             eco_imm_CD68  VS_CONTROL_SSTAR_eliminated   0.0080  -0.0056   0.0216
+147             eco_imm_CD68     VS_CONTROL_SSTAR_dormant   0.0000  -0.0392   0.0392
+148             eco_imm_CD68       VS_CONTROL_STUCK_overt   0.0080  -0.0016   0.0176
+149             eco_imm_CD68  VS_CONTROL_STUCK_eliminated   0.0160  -0.0032   0.0352
+150             eco_imm_CD68     VS_CONTROL_STUCK_dormant  -0.0400  -0.0692  -0.0108
+151             eco_imm_CD68  VS_CONTROL_fitblock_p_overt  -0.0017  -0.0053   0.0020
+152             eco_imm_CD68  VS_CONTROL_fitblock_dormant  -0.0290  -0.0473  -0.0107
+153  eco_combo_bone9p9_PTPRC                 loss_holdout  13.4054  10.9462  18.3094
+174  eco_combo_bone9p9_PTPRC      VS_CONTROL_loss_holdout   3.4935  -0.4679   7.6256
+175  eco_combo_bone9p9_PTPRC        VS_CONTROL_BASE_overt  -0.0060  -0.0164   0.0044
+176  eco_combo_bone9p9_PTPRC   VS_CONTROL_BASE_eliminated  -0.0060  -0.0148   0.0028
+177  eco_combo_bone9p9_PTPRC      VS_CONTROL_BASE_dormant   0.0720   0.0257   0.1183
+178  eco_combo_bone9p9_PTPRC       VS_CONTROL_SSTAR_overt   0.0000   0.0000   0.0000
+179  eco_combo_bone9p9_PTPRC  VS_CONTROL_SSTAR_eliminated  -0.0040  -0.0151   0.0071
+180  eco_combo_bone9p9_PTPRC     VS_CONTROL_SSTAR_dormant   0.0760   0.0304   0.1216
+181  eco_combo_bone9p9_PTPRC       VS_CONTROL_STUCK_overt   0.0120   0.0010   0.0230
+182  eco_combo_bone9p9_PTPRC  VS_CONTROL_STUCK_eliminated  -0.0080  -0.0237   0.0077
+183  eco_combo_bone9p9_PTPRC     VS_CONTROL_STUCK_dormant   0.0120  -0.0109   0.0349
+184  eco_combo_bone9p9_PTPRC  VS_CONTROL_fitblock_p_overt  -0.0023  -0.0068   0.0021
+185  eco_combo_bone9p9_PTPRC  VS_CONTROL_fitblock_dormant   0.0590   0.0392   0.0788
