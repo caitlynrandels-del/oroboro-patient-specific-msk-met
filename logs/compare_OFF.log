@@ -1,0 +1,216 @@
+          type       organ           msk_column  n_met_patients  n_involved  frac_involved     lo     hi  share_of_model_organ_involvements
+0     Prostate        bone             met_bone            1762        1139          0.646  0.624  0.668                              0.473
+1     Prostate        lung             met_lung            1762         247          0.140  0.125  0.157                              0.102
+2     Prostate       liver            met_liver            1762         272          0.154  0.138  0.172                              0.113
+3     Prostate       lymph          met_dist_ln            1762         752          0.427  0.404  0.450                              0.312
+4   ER+ Breast        bone             met_bone            1151         768          0.667  0.640  0.694                              0.396
+5   ER+ Breast        lung             met_lung            1151         350          0.304  0.278  0.331                              0.180
+6   ER+ Breast       liver            met_liver            1151         595          0.517  0.488  0.546                              0.307
+7   ER+ Breast       brain        met_cns_brain            1151         227          0.197  0.175  0.221                              0.117
+8         Lung        lung             met_lung            3349        1664          0.497  0.480  0.514                              0.323
+9         Lung        bone             met_bone            3349        1591          0.475  0.458  0.492                              0.309
+10        Lung       liver            met_liver            3349         747          0.223  0.209  0.237                              0.145
+11        Lung       brain        met_cns_brain            3349        1142          0.341  0.325  0.357                              0.222
+12    Melanoma        lung             met_lung             716         367          0.513  0.476  0.549                              0.350
+13    Melanoma        skin             met_skin             716         227          0.317  0.284  0.352                              0.217
+14    Melanoma       liver            met_liver             716         225          0.314  0.281  0.349                              0.215
+15    Melanoma       brain        met_cns_brain             716         229          0.320  0.287  0.355                              0.219
+16  Colorectal       liver            met_liver            2938        1967          0.670  0.652  0.686                              0.391
+17  Colorectal        lung             met_lung            2938        1382          0.470  0.452  0.488                              0.275
+18  Colorectal        bone             met_bone            2938         486          0.165  0.152  0.179                              0.097
+19  Colorectal  peritoneum  met_intra_abdominal            2938        1196          0.407  0.389  0.425                              0.238
+          type                             site  n_met_patients  n_involved  frac_involved     lo     hi  in_model
+17    Prostate    ANY_site_outside_model_organs            1762         935          0.531  0.507  0.554     False
+18    Prostate  ONLY_sites_outside_model_organs            1762         178          0.101  0.088  0.116     False
+36  ER+ Breast    ANY_site_outside_model_organs            1151         713          0.619  0.591  0.647     False
+37  ER+ Breast  ONLY_sites_outside_model_organs            1151          93          0.081  0.066  0.098     False
+55        Lung    ANY_site_outside_model_organs            3349        2316          0.692  0.676  0.707     False
+56        Lung  ONLY_sites_outside_model_organs            3349         471          0.141  0.129  0.153     False
+74    Melanoma    ANY_site_outside_model_organs             716         385          0.538  0.501  0.574     False
+75    Melanoma  ONLY_sites_outside_model_organs             716          44          0.061  0.046  0.081     False
+93  Colorectal    ANY_site_outside_model_organs            2938        1545          0.526  0.508  0.544     False
+94  Colorectal  ONLY_sites_outside_model_organs            2938         130          0.044  0.037  0.052     False
+subgroup tests 444 q<0.05: 111 |diff|>=0.10 & q<0.05: 77
+           type               feature       organ  n_with  n_without  frac_with  frac_without   diff  diff_lo  diff_hi       z      p   q_bh
+138  ER+ Breast  sample_is_metastasis       liver     577        574      0.686         0.347  0.340    0.285    0.394  12.257  0.000  0.000
+79     Prostate  sample_is_metastasis       lymph     823        939      0.606         0.269  0.337    0.293    0.381  15.071  0.000  0.000
+51     Prostate                amp_AR       lymph     265       1497      0.687         0.381  0.306    0.245    0.367   9.830  0.000  0.000
+48     Prostate                amp_AR        bone     265       1497      0.891         0.603  0.287    0.242    0.332  12.510  0.000  0.000
+76     Prostate  sample_is_metastasis        bone     823        939      0.800         0.512  0.287    0.245    0.329  13.382  0.000  0.000
+136  ER+ Breast  sample_is_metastasis        bone     577        574      0.806         0.528  0.278    0.226    0.330  10.469  0.000  0.000
+98   ER+ Breast              mut_ESR1       liver     135       1016      0.756         0.485  0.270    0.192    0.349   6.729  0.000  0.000
+75     Prostate         fga_top_third       lymph     586       1176      0.590         0.345  0.245    0.197    0.293   9.970  0.000  0.000
+52     Prostate             amp_FGFR1        bone      35       1727      0.886         0.642  0.244    0.136    0.352   4.439  0.000  0.000
+377  Colorectal            mut_CDKN2A        lung      30       2908      0.233         0.473 -0.240   -0.392   -0.087  -3.079  0.002  0.010
+72     Prostate         fga_top_third        bone     586       1176      0.805         0.567  0.238    0.196    0.281  10.920  0.000  0.000
+257        Lung  sample_is_metastasis        bone    1494       1855      0.598         0.376  0.223    0.189    0.256  13.136  0.000  0.000
+432  Colorectal  sample_is_metastasis       liver    1095       1843      0.807         0.588  0.220    0.187    0.252  13.282  0.000  0.000
+320    Melanoma             amp_CCND1        lung      35        681      0.714         0.502  0.212    0.058    0.366   2.694  0.007  0.030
+427  Colorectal             del_SMAD4  peritoneum     108       2830      0.611         0.399  0.212    0.118    0.306   4.431  0.000  0.000
+237        Lung              amp_EGFR        bone     243       3106      0.671         0.460  0.211    0.149    0.273   6.711  0.000  0.000
+137  ER+ Breast  sample_is_metastasis        lung     577        574      0.409         0.199  0.210    0.159    0.262   7.974  0.000  0.000
+231        Lung             amp_CCND1       brain      64       3285      0.547         0.337  0.210    0.087    0.333   3.344  0.001  0.005
+67     Prostate               del_RB1       lymph      62       1700      0.629         0.419  0.210    0.087    0.332   3.354  0.001  0.004
+433  Colorectal  sample_is_metastasis        lung    1095       1843      0.602         0.392  0.210    0.173    0.246  11.229  0.000  0.000
+50     Prostate                amp_AR       liver     265       1497      0.332         0.123  0.209    0.150    0.268   6.937  0.000  0.000
+66     Prostate               del_RB1       liver      62       1700      0.355         0.147  0.208    0.087    0.328   3.386  0.001  0.004
+239        Lung              amp_EGFR       brain     243       3106      0.531         0.326  0.205    0.140    0.270   6.185  0.000  0.000
+332    Melanoma  sample_is_metastasis        lung     618         98      0.540         0.337  0.204    0.102    0.305   3.934  0.000  0.001
+74     Prostate         fga_top_third       liver     586       1176      0.288         0.088  0.201    0.161    0.241   9.820  0.000  0.000
+                                          0           1      2         3           4         5
+arm                                     OFF         OFF    OFF       OFF         OFF        ON
+type                               Prostate  ER+ Breast   Lung  Melanoma  Colorectal  Prostate
+model_runs                            30000       30000  30000     30000       30000      4000
+model_runs_with_overt                  1524        4581   7108      5502        6323       102
+model_p_overt                         0.051       0.153  0.237     0.183       0.211     0.026
+real_met_patients                      1762        1151   3349       716        2938      1762
+real_with_model_organ                  1346         875   2570       574        2430      1346
+tvd_involvement_share                 0.045       0.038  0.065     0.045       0.063     0.079
+tvd_lo                                0.024       0.022  0.054     0.032       0.054      0.03
+tvd_hi                                0.069       0.053  0.075     0.065       0.074     0.177
+real_frac_ge2                         0.528       0.703  0.597     0.542        0.67     0.528
+real_ge2_lo                           0.502       0.672  0.578     0.501       0.651     0.502
+real_ge2_hi                           0.555       0.732  0.616     0.582       0.688     0.555
+model_frac_ge2                        0.139       0.486  0.623     0.549       0.603     0.039
+model_ge2_lo                          0.123       0.472  0.612     0.536       0.591     0.015
+model_ge2_hi                          0.157       0.501  0.634     0.563       0.615     0.097
+real_frac_any_site_outside_model      0.531       0.619  0.692     0.538       0.526     0.531
+real_outside_lo                       0.507       0.591  0.676     0.501       0.508     0.507
+real_outside_hi                       0.554       0.647  0.707     0.574       0.544     0.554
+model_frac_any_site_outside_model       0.0         0.0    0.0       0.0         0.0       0.0
+real_frac_no_model_organ              0.236        0.24  0.233     0.198       0.173     0.236
+    arm        type       organ  real_n  real_frac_involved  real_lo  real_hi  model_n  model_frac_involved  model_lo  model_hi   diff  real_share  model_share_involvement  model_share_lesions_as_calibrated
+0   OFF    Prostate        bone    1346               0.846    0.826    0.864     1524                0.588     0.563     0.612 -0.258       0.473                    0.511                              0.528
+1   OFF    Prostate        lung    1346               0.184    0.164    0.205     1524                0.092     0.078     0.107 -0.092       0.102                    0.080                              0.074
+2   OFF    Prostate       liver    1346               0.202    0.181    0.224     1524                0.136     0.120     0.155 -0.066       0.113                    0.119                              0.113
+3   OFF    Prostate       lymph    1346               0.559    0.532    0.585     1524                0.333     0.310     0.357 -0.225       0.312                    0.290                              0.286
+4   OFF  ER+ Breast        bone     875               0.878    0.854    0.898     4581                0.634     0.620     0.648 -0.244       0.396                    0.366                              0.436
+5   OFF  ER+ Breast        lung     875               0.400    0.368    0.433     4581                0.344     0.331     0.358 -0.056       0.180                    0.199                              0.166
+6   OFF  ER+ Breast       liver     875               0.680    0.648    0.710     4581                0.517     0.503     0.532 -0.163       0.307                    0.299                              0.294
+7   OFF  ER+ Breast       brain     875               0.259    0.231    0.289     4581                0.237     0.225     0.249 -0.023       0.117                    0.137                              0.105
+8   OFF        Lung        lung    2570               0.647    0.629    0.666     7108                0.644     0.632     0.655 -0.004       0.323                    0.294                              0.357
+9   OFF        Lung        bone    2570               0.619    0.600    0.638     7108                0.601     0.589     0.612 -0.018       0.309                    0.274                              0.278
+10  OFF        Lung       liver    2570               0.291    0.273    0.309     7108                0.424     0.412     0.435  0.133       0.145                    0.193                              0.148
+11  OFF        Lung       brain    2570               0.444    0.425    0.464     7108                0.522     0.510     0.534  0.078       0.222                    0.238                              0.217
+12  OFF    Melanoma        lung     574               0.639    0.599    0.678     5502                0.601     0.588     0.614 -0.039       0.350                    0.305                              0.363
+13  OFF    Melanoma        skin     574               0.395    0.356    0.436     5502                0.437     0.424     0.450  0.041       0.217                    0.222                              0.199
+14  OFF    Melanoma       liver     574               0.392    0.353    0.433     5502                0.456     0.443     0.469  0.064       0.215                    0.232                              0.214
+15  OFF    Melanoma       brain     574               0.399    0.360    0.440     5502                0.476     0.463     0.489  0.077       0.219                    0.242                              0.224
+16  OFF  Colorectal       liver    2430               0.809    0.793    0.825     6323                0.681     0.669     0.692 -0.129       0.391                    0.328                              0.409
+17  OFF  Colorectal        lung    2430               0.569    0.549    0.588     6323                0.582     0.570     0.594  0.013       0.275                    0.280                              0.276
+18  OFF  Colorectal        bone    2430               0.200    0.185    0.216     6323                0.294     0.283     0.305  0.094       0.097                    0.142                              0.093
+19  OFF  Colorectal  peritoneum    2430               0.492    0.472    0.512     6323                0.519     0.506     0.531  0.027       0.238                    0.250                              0.222
+    arm        type              pair  real_or  real_lo  real_hi  model_or  model_lo  model_hi  same_side_of_1  cis_overlap
+0   OFF    Prostate         bone|lung     0.80     0.55     1.15      0.16      0.10      0.24            True        False
+1   OFF    Prostate        bone|liver     1.72     1.13     2.62      0.11      0.07      0.16           False        False
+2   OFF    Prostate        bone|lymph     0.28     0.20     0.40      0.10      0.07      0.12            True        False
+3   OFF    Prostate        lung|liver     3.41     2.52     4.61      0.38      0.19      0.77           False        False
+4   OFF    Prostate        lung|lymph     1.79     1.34     2.39      0.28      0.17      0.45           False        False
+5   OFF    Prostate       liver|lymph     2.24     1.68     2.99      0.36      0.25      0.53           False        False
+6   OFF  ER+ Breast         bone|lung     1.13     0.75     1.71      0.78      0.69      0.88           False         True
+7   OFF  ER+ Breast        bone|liver     0.81     0.52     1.27      0.63      0.56      0.71            True         True
+8   OFF  ER+ Breast        bone|brain     3.66     1.90     7.05      0.91      0.79      1.05           False        False
+9   OFF  ER+ Breast        lung|liver     1.97     1.46     2.67      0.78      0.69      0.88           False        False
+10  OFF  ER+ Breast        lung|brain     1.85     1.36     2.51      1.10      0.95      1.27            True        False
+11  OFF  ER+ Breast       liver|brain     2.45     1.70     3.53      0.98      0.85      1.12           False        False
+12  OFF        Lung         lung|bone     0.57     0.48     0.67      1.33      1.21      1.47           False        False
+13  OFF        Lung        lung|liver     1.12     0.93     1.34      1.59      1.44      1.76            True        False
+14  OFF        Lung        lung|brain     0.63     0.53     0.74      1.56      1.42      1.72           False        False
+15  OFF        Lung        bone|liver     3.02     2.48     3.68      1.71      1.55      1.88            True        False
+16  OFF        Lung        bone|brain     1.63     1.38     1.91      1.55      1.41      1.71            True         True
+17  OFF        Lung       liver|brain     1.49     1.25     1.76      1.84      1.67      2.02            True         True
+18  OFF    Melanoma         lung|skin     0.32     0.22     0.46      1.20      1.07      1.34           False        False
+19  OFF    Melanoma        lung|liver     2.55     1.76     3.70      1.11      1.00      1.24            True        False
+20  OFF    Melanoma        lung|brain     1.49     1.05     2.12      1.04      0.94      1.16            True         True
+21  OFF    Melanoma        skin|liver     0.46     0.32     0.65      1.32      1.18      1.47           False        False
+22  OFF    Melanoma        skin|brain     0.42     0.29     0.60      1.26      1.13      1.40           False        False
+23  OFF    Melanoma       liver|brain     1.45     1.03     2.04      1.25      1.12      1.39            True         True
+24  OFF  Colorectal        liver|lung     1.25     1.02     1.53      1.03      0.93      1.15            True         True
+25  OFF  Colorectal        liver|bone     1.56     1.18     2.06      1.51      1.34      1.70            True         True
+26  OFF  Colorectal  liver|peritoneum     0.63     0.51     0.77      1.13      1.02      1.26           False        False
+27  OFF  Colorectal         lung|bone     3.46     2.73     4.37      1.82      1.62      2.04            True        False
+28  OFF  Colorectal   lung|peritoneum     0.78     0.66     0.91      1.35      1.22      1.49           False        False
+29  OFF  Colorectal   bone|peritoneum     1.28     1.05     1.56      1.86      1.66      2.08            True        False
+    arm        type       organ  real_n  real_share  real_lo  real_hi  model_n  model_share  model_lo  model_hi
+0   OFF    Prostate        bone    1317       0.629    0.603    0.655     1524        0.530     0.504     0.554
+1   OFF    Prostate        lung    1317       0.061    0.050    0.076     1524        0.075     0.063     0.089
+2   OFF    Prostate       liver    1317       0.034    0.026    0.046     1524        0.119     0.104     0.137
+3   OFF    Prostate       lymph    1317       0.275    0.252    0.300     1524        0.276     0.254     0.299
+4   OFF  ER+ Breast        bone     856       0.596    0.563    0.628     4581        0.425     0.411     0.439
+5   OFF  ER+ Breast        lung     856       0.147    0.124    0.172     4581        0.173     0.162     0.184
+6   OFF  ER+ Breast       liver     856       0.228    0.201    0.257     4581        0.296     0.283     0.309
+7   OFF  ER+ Breast       brain     856       0.029    0.020    0.043     4581        0.106     0.098     0.116
+8   OFF        Lung        lung    2484       0.367    0.349    0.386     7108        0.334     0.323     0.345
+9   OFF        Lung        bone    2484       0.349    0.331    0.368     7108        0.289     0.279     0.300
+10  OFF        Lung       liver    2484       0.091    0.080    0.103     7108        0.159     0.151     0.168
+11  OFF        Lung       brain    2484       0.193    0.178    0.209     7108        0.218     0.208     0.227
+12  OFF    Melanoma        lung     559       0.387    0.347    0.428     5502        0.339     0.326     0.351
+13  OFF    Melanoma        skin     559       0.277    0.241    0.315     5502        0.205     0.194     0.216
+14  OFF    Melanoma       liver     559       0.161    0.133    0.194     5502        0.222     0.211     0.233
+15  OFF    Melanoma       brain     559       0.175    0.146    0.209     5502        0.235     0.224     0.246
+16  OFF  Colorectal       liver    2401       0.617    0.597    0.636     6323        0.386     0.374     0.398
+17  OFF  Colorectal        lung    2401       0.166    0.151    0.181     6323        0.283     0.272     0.295
+18  OFF  Colorectal        bone    2401       0.021    0.016    0.028     6323        0.095     0.088     0.102
+19  OFF  Colorectal  peritoneum    2401       0.196    0.181    0.213     6323        0.236     0.225     0.246
+    arm        type  n_organs   real  real_lo  real_hi  model  model_lo  model_hi
+0   OFF    Prostate         1  0.472    0.445    0.498  0.861     0.843     0.877
+1   OFF    Prostate         2  0.321    0.297    0.346  0.129     0.113     0.147
+2   OFF    Prostate         3  0.152    0.134    0.172  0.009     0.005     0.015
+3   OFF    Prostate         4  0.055    0.044    0.068  0.001     0.000     0.004
+4   OFF  ER+ Breast         1  0.297    0.268    0.328  0.514     0.499     0.528
+5   OFF  ER+ Breast         2  0.301    0.271    0.332  0.285     0.272     0.298
+6   OFF  ER+ Breast         3  0.290    0.261    0.321  0.156     0.146     0.167
+7   OFF  ER+ Breast         4  0.112    0.093    0.135  0.045     0.039     0.051
+8   OFF        Lung         1  0.403    0.384    0.422  0.377     0.366     0.388
+9   OFF        Lung         2  0.293    0.276    0.311  0.244     0.234     0.254
+10  OFF        Lung         3  0.202    0.187    0.218  0.190     0.182     0.200
+11  OFF        Lung         4  0.101    0.090    0.113  0.188     0.179     0.197
+12  OFF    Melanoma         1  0.458    0.418    0.499  0.451     0.437     0.464
+13  OFF    Melanoma         2  0.314    0.277    0.353  0.250     0.239     0.262
+14  OFF    Melanoma         3  0.172    0.144    0.206  0.178     0.169     0.189
+15  OFF    Melanoma         4  0.056    0.040    0.078  0.121     0.113     0.130
+16  OFF  Colorectal         1  0.330    0.312    0.349  0.397     0.385     0.409
+17  OFF  Colorectal         2  0.349    0.330    0.368  0.263     0.253     0.274
+18  OFF  Colorectal         3  0.240    0.224    0.258  0.207     0.198     0.218
+19  OFF  Colorectal         4  0.080    0.070    0.092  0.133     0.124     0.141
+    arm        type frailty_tertile       organ     n  frac_involved  share  mean_organs
+0   OFF    Prostate             low        bone   508          0.524  0.505        1.037
+1   OFF    Prostate             low        lung   508          0.093  0.089        1.037
+2   OFF    Prostate             low       liver   508          0.126  0.121        1.037
+3   OFF    Prostate             low       lymph   508          0.295  0.285        1.037
+4   OFF    Prostate            high        bone   508          0.681  0.530        1.285
+5   OFF    Prostate            high        lung   508          0.083  0.064        1.285
+6   OFF    Prostate            high       liver   508          0.134  0.104        1.285
+7   OFF    Prostate            high       lymph   508          0.388  0.302        1.285
+8   OFF  ER+ Breast             low        bone  1527          0.452  0.384        1.177
+9   OFF  ER+ Breast             low        lung  1527          0.220  0.187        1.177
+10  OFF  ER+ Breast             low       liver  1527          0.369  0.313        1.177
+11  OFF  ER+ Breast             low       brain  1527          0.136  0.116        1.177
+12  OFF  ER+ Breast            high        bone  1527          0.849  0.350        2.428
+13  OFF  ER+ Breast            high        lung  1527          0.497  0.205        2.428
+14  OFF  ER+ Breast            high       liver  1527          0.713  0.293        2.428
+15  OFF  ER+ Breast            high       brain  1527          0.369  0.152        2.428
+16  OFF        Lung             low        lung  2370          0.395  0.308        1.284
+17  OFF        Lung             low        bone  2370          0.376  0.292        1.284
+18  OFF        Lung             low       liver  2370          0.223  0.174        1.284
+19  OFF        Lung             low       brain  2370          0.290  0.226        1.284
+20  OFF        Lung            high        lung  2369          0.905  0.276        3.282
+21  OFF        Lung            high        bone  2369          0.875  0.267        3.282
+22  OFF        Lung            high       liver  2369          0.694  0.212        3.282
+23  OFF        Lung            high       brain  2369          0.806  0.246        3.282
+24  OFF    Melanoma             low        lung  1834          0.404  0.330        1.223
+25  OFF    Melanoma             low        skin  1834          0.249  0.204        1.223
+26  OFF    Melanoma             low       liver  1834          0.268  0.219        1.223
+27  OFF    Melanoma             low       brain  1834          0.302  0.247        1.223
+28  OFF    Melanoma            high        lung  1834          0.836  0.286        2.920
+29  OFF    Melanoma            high        skin  1834          0.670  0.229        2.920
+30  OFF    Melanoma            high       liver  1834          0.703  0.241        2.920
+31  OFF    Melanoma            high       brain  1834          0.710  0.243        2.920
+32  OFF  Colorectal             low       liver  2108          0.467  0.368        1.267
+33  OFF  Colorectal             low        lung  2108          0.357  0.282        1.267
+34  OFF  Colorectal             low        bone  2108          0.128  0.101        1.267
+35  OFF  Colorectal             low  peritoneum  2108          0.315  0.249        1.267
+36  OFF  Colorectal            high       liver  2108          0.917  0.303        3.027
+37  OFF  Colorectal            high        lung  2108          0.828  0.274        3.027
+38  OFF  Colorectal            high        bone  2108          0.506  0.167        3.027
+39  OFF  Colorectal            high  peritoneum  2108          0.776  0.256        3.027
