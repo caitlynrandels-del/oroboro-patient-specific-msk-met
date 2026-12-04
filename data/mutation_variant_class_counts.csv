@@ -1,0 +1,17 @@
+Variant_Classification,count
+Missense_Mutation,162762
+Nonsense_Mutation,23114
+Frame_Shift_Del,20668
+Frame_Shift_Ins,7773
+Splice_Site,7767
+In_Frame_Del,4030
+5'Flank,2592
+In_Frame_Ins,798
+Translation_Start_Site,262
+Splice_Region,222
+Nonstop_Mutation,152
+Intron,127
+3'Flank,101
+5'UTR,30
+Silent,20
+IGR,1
