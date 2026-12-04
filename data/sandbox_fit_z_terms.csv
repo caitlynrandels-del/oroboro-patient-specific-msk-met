@@ -1,0 +1,97 @@
+variant,term,z
+eco_control,ever_dorm,1.1519286722553517
+eco_control,p_dtc[ER+ Breast],1.8555555555555567
+eco_control,inc[Prostate],1.8666666666666683
+eco_control,tvd[Prostate],3.0588457185967552
+eco_control,ge2[Prostate],-7.439635958395243
+eco_control,inc[ER+ Breast],1.8943533697632056
+eco_control,tvd[ER+ Breast],2.2332920402292813
+eco_control,ge2[ER+ Breast],-4.057142857142854
+eco_control,inc[Lung],4.61639344262295
+eco_control,tvd[Lung],3.488162818941688
+eco_control,ge2[Lung],0.7819220813050509
+eco_control,tvd[Melanoma],2.3002624420290725
+eco_control,ge2[Melanoma],0.2748741773132046
+eco_control,inc[Colorectal],1.5575757575757576
+eco_control,tvd[Colorectal],3.715904494240153
+eco_control,ge2[Colorectal],-2.214475913822318
+eco_bone_pO2_32,ever_dorm,1.12099032770319
+eco_bone_pO2_32,p_dtc[ER+ Breast],1.9111111111111116
+eco_bone_pO2_32,inc[Prostate],1.2000000000000013
+eco_bone_pO2_32,tvd[Prostate],2.907330567081604
+eco_bone_pO2_32,ge2[Prostate],-7.23130262506191
+eco_bone_pO2_32,inc[ER+ Breast],1.7850637522768669
+eco_bone_pO2_32,tvd[ER+ Breast],3.0749362598381556
+eco_bone_pO2_32,ge2[ER+ Breast],-4.560739979445013
+eco_bone_pO2_32,inc[Lung],4.61639344262295
+eco_bone_pO2_32,tvd[Lung],3.5157637786941764
+eco_bone_pO2_32,ge2[Lung],0.8656040896732509
+eco_bone_pO2_32,tvd[Melanoma],2.3002624420290725
+eco_bone_pO2_32,ge2[Melanoma],0.2748741773132046
+eco_bone_pO2_32,inc[Colorectal],1.5575757575757576
+eco_bone_pO2_32,tvd[Colorectal],3.7967367443609246
+eco_bone_pO2_32,ge2[Colorectal],-2.214475913822318
+eco_bone_pO2_9p9,ever_dorm,1.0628366820329953
+eco_bone_pO2_9p9,p_dtc[ER+ Breast],2.1333333333333333
+eco_bone_pO2_9p9,inc[Prostate],-1.1333333333333335
+eco_bone_pO2_9p9,tvd[Prostate],4.7252041226074155
+eco_bone_pO2_9p9,ge2[Prostate],-7.955940306221329
+eco_bone_pO2_9p9,inc[ER+ Breast],1.4936247723132967
+eco_bone_pO2_9p9,tvd[ER+ Breast],4.370727743639226
+eco_bone_pO2_9p9,ge2[ER+ Breast],-5.354852780806977
+eco_bone_pO2_9p9,inc[Lung],4.61639344262295
+eco_bone_pO2_9p9,tvd[Lung],3.6581630757950876
+eco_bone_pO2_9p9,ge2[Lung],0.751332439590624
+eco_bone_pO2_9p9,tvd[Melanoma],2.3002624420290725
+eco_bone_pO2_9p9,ge2[Melanoma],0.2748741773132046
+eco_bone_pO2_9p9,inc[Colorectal],1.5575757575757576
+eco_bone_pO2_9p9,tvd[Colorectal],3.9049439864592106
+eco_bone_pO2_9p9,ge2[Colorectal],-2.214475913822318
+eco_imm_PTPRC,ever_dorm,1.1719384385677787
+eco_imm_PTPRC,p_dtc[ER+ Breast],2.0777777777777784
+eco_imm_PTPRC,inc[Prostate],0.5333333333333343
+eco_imm_PTPRC,tvd[Prostate],3.010019228822993
+eco_imm_PTPRC,ge2[Prostate],-6.278921672680957
+eco_imm_PTPRC,inc[ER+ Breast],2.040072859744991
+eco_imm_PTPRC,tvd[ER+ Breast],2.752896368820914
+eco_imm_PTPRC,ge2[ER+ Breast],-4.3311154598825805
+eco_imm_PTPRC,inc[Lung],4.61639344262295
+eco_imm_PTPRC,tvd[Lung],3.5061331341161064
+eco_imm_PTPRC,ge2[Lung],0.8955901426718582
+eco_imm_PTPRC,tvd[Melanoma],2.9606542440303576
+eco_imm_PTPRC,ge2[Melanoma],-0.007507652029952183
+eco_imm_PTPRC,inc[Colorectal],1.5575757575757576
+eco_imm_PTPRC,tvd[Colorectal],3.968794535291352
+eco_imm_PTPRC,ge2[Colorectal],-2.1832170334585776
+eco_imm_CD68,ever_dorm,1.0973675095254598
+eco_imm_CD68,p_dtc[ER+ Breast],1.4666666666666661
+eco_imm_CD68,inc[Prostate],-0.13333333333333255
+eco_imm_CD68,tvd[Prostate],2.556453374099148
+eco_imm_CD68,ge2[Prostate],-5.949251343010627
+eco_imm_CD68,inc[ER+ Breast],1.8579234972677592
+eco_imm_CD68,tvd[ER+ Breast],2.54639175257732
+eco_imm_CD68,ge2[ER+ Breast],-4.269908814589663
+eco_imm_CD68,inc[Lung],4.61639344262295
+eco_imm_CD68,tvd[Lung],3.5519171123834496
+eco_imm_CD68,ge2[Lung],0.5308760562004489
+eco_imm_CD68,tvd[Melanoma],3.0560029880710604
+eco_imm_CD68,ge2[Melanoma],0.135191637630665
+eco_imm_CD68,inc[Colorectal],1.5272727272727276
+eco_imm_CD68,tvd[Colorectal],3.9592923871993633
+eco_imm_CD68,ge2[Colorectal],-2.202827690176423
+eco_combo_bone9p9_PTPRC,ever_dorm,1.0509271685642956
+eco_combo_bone9p9_PTPRC,p_dtc[ER+ Breast],2.3000000000000003
+eco_combo_bone9p9_PTPRC,inc[Prostate],-2.1333333333333333
+eco_combo_bone9p9_PTPRC,tvd[Prostate],6.0377736442981815
+eco_combo_bone9p9_PTPRC,ge2[Prostate],-6.564635958395242
+eco_combo_bone9p9_PTPRC,inc[ER+ Breast],1.6029143897996354
+eco_combo_bone9p9_PTPRC,tvd[ER+ Breast],4.628441340913915
+eco_combo_bone9p9_PTPRC,ge2[ER+ Breast],-5.54968017057569
+eco_combo_bone9p9_PTPRC,inc[Lung],4.61639344262295
+eco_combo_bone9p9_PTPRC,tvd[Lung],3.8073191564799074
+eco_combo_bone9p9_PTPRC,ge2[Lung],0.8656040896732509
+eco_combo_bone9p9_PTPRC,tvd[Melanoma],2.9606542440303576
+eco_combo_bone9p9_PTPRC,ge2[Melanoma],-0.007507652029952183
+eco_combo_bone9p9_PTPRC,inc[Colorectal],1.5575757575757576
+eco_combo_bone9p9_PTPRC,tvd[Colorectal],4.084927491125459
+eco_combo_bone9p9_PTPRC,ge2[Colorectal],-2.1832170334585776
