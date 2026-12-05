@@ -25,3 +25,8 @@ MSK-MET data: Nguyen B, Fong C, Luthra A, et al., *Genomic characterization of m
 - [oroboro-forward-combined-run](https://github.com/caitlynrandels-del/oroboro-forward-combined-run) - the forward run (and predator stage) that the sandbox control reproduced exactly (1,500 of 1,500 tanks).
 - [oroboro-launcher](https://github.com/caitlynrandels-del/oroboro-launcher) - the launcher tool.
 - [oroboro-exit-seeking-scenario](https://github.com/caitlynrandels-del/oroboro-exit-seeking-scenario) - the companion exit-seeking scenario.
+
+## Copyright / License
+Copyright (c) 2026 Caitlyn Connor Randels. All rights reserved.
+
+Viewing and interacting with the site at https://ccrandels.com/ is permitted. Copying, modifying, redistributing, or reusing the code, design, data, or concepts (including Oroboro, Orb logic, Unified System, and RMF) without written permission is prohibited.
