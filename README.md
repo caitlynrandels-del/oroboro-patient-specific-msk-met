@@ -1,4 +1,4 @@
-# Oroboro patient-specific MSK-MET comparison (speculative modeling)
+# Oroboro patient-specific MSK-MET comparison
 
 **Scope note: speculative computational modeling only. No clinical claims and no medical advice. Nothing here is about any real, identifiable person.** All patient data used are public and de-identified.
 
